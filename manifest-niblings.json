@@ -1,0 +1,12 @@
+{
+  "name": "Niblings Studio",
+  "short_name": "Niblings",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f1e7",
+  "theme_color": "#14142a",
+  "icons": []
+}

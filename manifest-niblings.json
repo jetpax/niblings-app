@@ -1,12 +1,13 @@
 {
   "name": "Niblings Studio",
   "short_name": "Niblings",
+  "description": "Set up your Nibling from your browser: its name and personality, its face and colourway, and what its agent does.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#f6f1e7",
-  "theme_color": "#14142a",
+  "background_color": "#e8eaec",
+  "theme_color": "#101214",
   "icons": []
 }

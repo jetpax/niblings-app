@@ -56,6 +56,7 @@
   "scriptos": [{ "id": "calmpilot" }, { "id": "pfc", "once": true }],
   "app": { "id": "calmpilot", "opens": "home" },
   "setup": ["flash", "wifi", "install"],
+  "pairing": "device",
   "install_slides": [
     {"img": "appliances/calmpilot-slides/home.png", "kind": "reader", "caption": "Home shows the time, your reading today and the book you're in."},
     {"img": "appliances/calmpilot-slides/word.png", "kind": "reader", "caption": "Touch and hold a word to look it up."},

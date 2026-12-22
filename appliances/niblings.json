@@ -3,6 +3,7 @@
   "name": "Niblings",
   "page_name": "Niblings Studio",
   "summary": "Set up your Nibling from your browser: its name and personality, its face and colourway, and what its agent does.",
+  "store": { "hosts": ["apps.niblings.ai"], "kinds": ["Niblets"] },
   "device_name": "puck",
   "release": "0.1.0",
   "address": "studio.niblings.ai",
